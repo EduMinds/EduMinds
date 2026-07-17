@@ -11,7 +11,7 @@ import { toast } from "react-toastify";
 import axios from "axios";
 
 const Footer = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const [email, setEmail] = useState("");
 
   const submitHandler = async (event) => {

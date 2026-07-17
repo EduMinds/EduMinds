@@ -3,10 +3,10 @@ import axios from "axios";
 import { useLocation, useNavigate } from "react-router-dom";
 
 const Assessment = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const [selectedOption, setSelectedOption] = useState("");
   const [skills, setSkills] = useState({});
-  const [error, setError] = useState("");
+  const [,setError] = useState("");
   const navigate = useNavigate();
   const location = useLocation();
   const { courseTitle, C_ID } = location.state || {};

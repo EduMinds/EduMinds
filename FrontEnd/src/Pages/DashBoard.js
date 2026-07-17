@@ -8,16 +8,16 @@ import ProgressBar from "../components/ProgressBar";
 import EnrollmentPopup from "../components/EnrollmentPopup";
 
 const DashBoard = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const [view, setView] = useState("video");
   const [courses, setCourses] = useState([]);
-  const [error, setError] = useState(null);
+  const [, setError] = useState(null);
   const [loading, setLoading] = useState(true);
   const [showPopup, setShowPopup] = useState(false);
   const userInfo = useSelector((state) => state.auth.userInfo);
   const location = useLocation();
   const navigate = useNavigate();
-  const { C_ID, level, courseTitle, State, from } = location.state || {};
+  const { C_ID, level, courseTitle, State } = location.state || {};
   const [Level, setLevel] = useState(0);
 
   useEffect(() => {

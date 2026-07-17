@@ -8,7 +8,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { setWatchedVideos } from "../store/progressSlice";
 
 const VideoPlayerPage = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const location = useLocation();
   const navigate = useNavigate();
   const {

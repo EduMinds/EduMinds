@@ -6,12 +6,12 @@ import axios from "axios";
 import { useSelector } from "react-redux";
 
 const EveryDayQuestion = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [loading, setLoading] = useState(true);
   const [questions, setQuestions] = useState([]);
   const [answers, setAnswers] = useState({});
-  const [error, setError] = useState("");
+  const [, setError] = useState("");
   const userInfo = useSelector((state) => state.auth.userInfo);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const location = useLocation();
@@ -59,7 +59,7 @@ const EveryDayQuestion = () => {
     };
 
     everyDayQuestionHandler();
-  }, [C_ID, level]);
+  }, [C_ID, level,email_id]);
 
   const handleChange = (questionId, selectedOption) => {
     setAnswers((prevAnswers) => ({

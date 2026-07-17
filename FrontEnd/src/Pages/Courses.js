@@ -5,11 +5,11 @@ import Loader from "../components/Loader";
 import { useSelector } from "react-redux";
 
 const Courses = () => {
-  const API_URL = "https://edu-minds-ebon.vercel.app";
+  const API_URL = "https://edu-minds-be.vercel.app";
   const [courses, setCourses] = useState([]);
   const [enroll, setEnroll] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
+  const [, setError] = useState(null);
   const userInfo = useSelector((state) => state.auth.userInfo);
 
   // Fetch courses data from backend

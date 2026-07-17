@@ -42,7 +42,7 @@ const Header = () => {
         
         {/* Logo and Title aligned side by side */}
         <div className="flex items-center">
-          <img src={LOGO} alt="logo image" className="h-12 w-12 rounded-full" />
+          <img src={LOGO} alt="logo" className="h-12 w-12 rounded-full" />
           <span className="ml-4 text-2xl md:text-3xl font-bold text-white">EduMinds</span>
         </div>
 
